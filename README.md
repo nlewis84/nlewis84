@@ -55,11 +55,11 @@ With over a decade of experience as a public school music educator, I bring stro
 ## ⚡️ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#41](https://github.com/nlewis84/alone-against-the-dark-v2/pull/41) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
-2. 💪 Opened PR [#40](https://github.com/nlewis84/alone-against-the-dark-v2/pull/40) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
-3. 💪 Opened PR [#39](https://github.com/nlewis84/alone-against-the-dark-v2/pull/39) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
-4. 💪 Opened PR [#38](https://github.com/nlewis84/alone-against-the-dark-v2/pull/38) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
-5. 💪 Opened PR [#37](https://github.com/nlewis84/alone-against-the-dark-v2/pull/37) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
+1. 🎉 Merged PR [#44](https://github.com/nlewis84/alone-against-the-dark-v2/pull/44) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
+2. 💪 Opened PR [#44](https://github.com/nlewis84/alone-against-the-dark-v2/pull/44) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
+3. 🎉 Merged PR [#43](https://github.com/nlewis84/alone-against-the-dark-v2/pull/43) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
+4. 💪 Opened PR [#43](https://github.com/nlewis84/alone-against-the-dark-v2/pull/43) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
+5. 🎉 Merged PR [#41](https://github.com/nlewis84/alone-against-the-dark-v2/pull/41) in [nlewis84/alone-against-the-dark-v2](https://github.com/nlewis84/alone-against-the-dark-v2)
 <!--END_SECTION:activity-->
 
 ## :book: Skills and Stats
